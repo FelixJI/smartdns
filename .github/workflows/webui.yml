@@ -8,6 +8,7 @@ on:
 
 jobs:
   build:
+    name: WebUI build and tests
 
     runs-on: ubuntu-latest
 
